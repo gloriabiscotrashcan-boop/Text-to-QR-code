@@ -1,3 +1,5 @@
 The app is made with CodeTyphon
+Use main.exe to input text, it will call qrcode.exe to convert it into QR code in GIF file.
 
-Need help about crosslink compile to Linux. Keep getting file not found.
+Help needed:
+Cannnot crosslink compile to Linux. Keep getting file not found.
